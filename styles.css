@@ -178,6 +178,8 @@ p{margin:0 0 1em;max-width:62ch}
 .footer{padding:36px 0;border-top:1px solid var(--line);font-size:14.5px;color:var(--muted)}
 .footer__in{display:flex;flex-wrap:wrap;gap:8px 28px}
 .footer p{margin:0}
+.footer__brand{display:flex;align-items:center;gap:12px}
+.footer__brand img{height:36px;width:auto;display:block}
 .footer a{color:var(--ink)}
 
 /* legal */
