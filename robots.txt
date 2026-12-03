@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://murzzsite.github.io/anasta-boe-vokal/sitemap.xml
+Sitemap: https://anastavocalcoach.art/sitemap.xml
