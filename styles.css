@@ -236,3 +236,13 @@ p{margin:0 0 1em;max-width:62ch}
   .is-pin .stage.is-on,.role.is-on{animation:none}
   *{transition-duration:.01ms!important}
 }
+
+/* первый урок */
+.first{background:var(--sky)}
+.first__list{list-style:none;counter-reset:fl;margin:0 0 32px;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(18px,2.4vw,32px)}
+.first__list li{counter-increment:fl;border-top:3px solid var(--rose);padding-top:16px}
+.first__list li::before{content:counter(fl);display:block;font:700 30px/1 var(--f-d);color:var(--rose);margin-bottom:12px}
+.first__list h3{font-size:19px;margin-bottom:10px}
+.first__list p{margin:0;font-size:15.5px}
+@media (max-width:900px){.first__list{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.first__list{grid-template-columns:1fr}.first .btn{width:100%}}
